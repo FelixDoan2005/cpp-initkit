@@ -1,0 +1,15 @@
+# Store and check out text files with LF line endings on every platform.
+# Overrides core.autocrlf, so templates are byte-identical on Windows,
+# Linux and macOS and the generator produces the same output everywhere.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files: no line-ending conversion or textual diffs.
+*.png binary
+*.jpg binary
+*.ico binary
+*.gz  binary
+*.zip binary

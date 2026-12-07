@@ -1,0 +1,29 @@
+# cpp-initkit repository ignores.
+# Template directories carry their own .gitignore for generated projects.
+# Patterns starting with "/" apply only to the repository root, so they never
+# hide template content such as templates/common/.vscode/.
+
+# Build trees, including builds of templates during local testing
+build/
+build-*/
+out/
+
+# CMake
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and IDEs (root only)
+/.vscode/
+/.vs/
+/.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
